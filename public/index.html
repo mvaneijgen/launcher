@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Launcher — A web launcher for iPhone by Mitchel van Eijgen</title>
+  <meta name="description" content="Try a web take on Launch Center Pro. Explore sample iPhone shortcuts, links and loyalty cards, and see how I built Launcher with JavaScript and Node.js.">
+  <meta name="author" content="Mitchel van Eijgen">
+  <meta name="theme-color" content="#f8f7f2">
+  <meta name="robots" content="max-image-preview:large">
+  <link rel="icon" href="/mark.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://launcher.mvaneijgen.nl/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Launcher">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Launcher — A web launcher for iPhone">
+  <meta property="og:description" content="My take on Launch Center Pro, built with web tools. Try the interactive demo and see how it works.">
+  <meta property="og:url" content="https://launcher.mvaneijgen.nl/">
+  <meta property="og:image" content="https://launcher.mvaneijgen.nl/share-v1.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Launcher’s colorful shortcut icons on an iPhone below the words One tap away.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Launcher — A web launcher for iPhone">
+  <meta name="twitter:description" content="My take on Launch Center Pro, built with web tools. Try the interactive demo and see how it works.">
+  <meta name="twitter:image" content="https://launcher.mvaneijgen.nl/share-v1.jpg">
+  <meta name="twitter:image:alt" content="Launcher’s colorful shortcut icons on an iPhone below the words One tap away.">
+  <link rel="preload" href="/fonts/host-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/demo.js"></script>
+  <script async src="https://mvaneijgen.nl/credits/maker-credit.js?v=2"></script>
+</head>
+<body id="top">
+  <header class="wrap">
+    <a class="brand" href="#top"><img src="/mark.svg" width="36" height="36" alt="">Launcher</a>
+    <nav aria-label="Project">
+      <a href="#how">How it works</a>
+      <a href="#stack">Tech stack</a>
+      <a class="github" href="https://github.com/mvaneijgen/launcher" aria-label="Demo source on GitHub">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .7a11.6 11.6 0 0 0-3.66 22.6c.58.1.8-.25.8-.56v-2.17c-3.24.71-3.93-1.37-3.93-1.37-.53-1.35-1.3-1.71-1.3-1.71-1.06-.72.08-.71.08-.71 1.17.08 1.78 1.19 1.78 1.19 1.04 1.78 2.73 1.27 3.4.97.1-.75.41-1.27.74-1.56-2.59-.3-5.31-1.3-5.31-5.76 0-1.27.45-2.31 1.2-3.13-.12-.29-.52-1.47.11-3.08 0 0 .99-.32 3.21 1.19a11.2 11.2 0 0 1 5.85 0c2.22-1.51 3.2-1.19 3.2-1.19.64 1.61.24 2.79.12 3.08a4.5 4.5 0 0 1 1.2 3.13c0 4.48-2.73 5.46-5.33 5.75.42.37.79 1.08.79 2.17v3.2c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg>
+        <span>GitHub</span><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
+      </a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero wrap" aria-labelledby="headline">
+      <div class="intro">
+        <h1 id="headline">One tap<br><span>away<svg aria-hidden="true" viewBox="0 0 310 38" preserveAspectRatio="none"><path fill="currentColor" d="M3 25Q110 -6 290 5C309 6 316 15 298 15Q147 12 9 36Q-3 37 3 25Z"/></svg></span><b>.</b></h1>
+        <p>My take on <a href="https://contrast.co/launch-center-pro/">Launch Center Pro</a>, built with web tools. Run shortcuts, open links and pull up loyalty cards from one screen.</p>
+        <div class="cta">
+          <button id="try" class="primary" aria-haspopup="dialog">Try the demo <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17M13 5l7 7-7 7"/></svg></button>
+          <span>Sample data only</span>
+        </div>
+      </div>
+      <div class="stage">
+        <div class="disc"></div>
+        <svg class="rays" viewBox="0 0 86 83" aria-hidden="true"><path d="M6 66Q25 65 43 70M16 20Q35 31 51 49M60 4Q68 18 73 37"/></svg>
+        <div class="hint" aria-hidden="true">Tap around!
+          <svg viewBox="0 0 110 110"><path d="M85 6c18 60-47 65-42 41 4-23 76-3-34 51m9-20L7 99l25 2"/></svg>
+        </div>
+        <div id="dock">
+          <div class="phone" role="region" aria-label="Interactive Launcher demo">
+            <div class="screen">
+              <div class="status" aria-hidden="true">
+                <span>9:41</span><i></i>
+                <svg viewBox="0 0 72 14" fill="currentColor">
+                  <path d="M0 9h3v4H0zm5-2h3v6H5zm5-3h3v9h-3zm5-3h3v12h-3zM23 5q9-9 18 0l-2 2q-7-7-14 0zm3.5 3.5q5.5-6 11 0l-2 2q-3.5-4-7 0zM30 12q2-2.5 4 0l-2 2z"/>
+                  <rect x="47" y="1.5" width="22" height="11" rx="3" fill="none" stroke="currentColor"/><rect x="49" y="3.5" width="18" height="7" rx="1.5"/><path d="M71 5v4q2-2 0-4"/>
+                </svg>
+              </div>
+              <div id="app"><noscript>Enable JavaScript to try the sample actions.</noscript></div>
+              <div class="indicator"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="info wrap" id="how">
+      <h2>How it works<span>.</span></h2>
+      <div class="prose">
+        <p>I liked how Launch Center Pro let me jump straight into a task. I wanted that same grid of actions on my iPhone, with a layout I could change in a browser.</p>
+        <h3>One tile, one action</h3>
+        <p>I add Launcher to my Home Screen from Safari. When I tap an action, a link opens a website, jumps into an app or runs an Apple Shortcut. Try <button data-example="focus">Focus</button> to see the link behind it.</p>
+        <h3>Group related actions</h3>
+        <p>A stack puts a whole page behind one tile. Tap <button data-example="travel">Travel</button> to open it. In the full app I can also hold, slide to a destination and lift my finger to launch it.</p>
+        <h3>Keep cards handy</h3>
+        <p>I can show my <button data-example="coffee">coffee card</button> even when the café has no reception. The demo uses made-up codes and previews each action without leaving this page.</p>
+      </div>
+    </section>
+    <section class="info wrap" id="stack">
+      <h2>Tech stack<span>.</span></h2>
+      <div class="prose">
+        <p>The full launcher is a progressive web app. This demo is a separate static site with the same kind of grid and a few sample actions.</p>
+        <h3>HTML, CSS &amp; JavaScript</h3>
+        <p>CSS Grid lays out the tiles. JavaScript turns a JSON list into pages of links. Vite bundles the app, and CodeMirror powers the advanced JSON editor.</p>
+        <h3>Service worker &amp; Cache Storage</h3>
+        <p>A service worker saves the interface and the latest configuration for offline use. JsBarcode and QRCode draw the cards on the device.</p>
+        <h3>Node.js &amp; JSON</h3>
+        <p>A small Node.js server on my private network saves one JSON file per profile. I can edit the layout on my laptop and use it on my phone.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <maker-credit project="Launcher" reason="I wanted my favorite actions and loyalty cards within one tap, using the web tools I already know."><a href="https://mvaneijgen.nl/">Mitchel van Eijgen</a></maker-credit>
+    <span>Launcher demo v1.0</span><a href="#top">Back to top ↑</a>
+  </footer>
+  <dialog aria-label="Launcher demo" id="demo">
+    <div class="controls"><button id="reset">Reset demo</button><button id="close">Close ✕</button></div>
+  </dialog>
+</body>
+</html>
