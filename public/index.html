@@ -30,6 +30,9 @@
   <link rel="stylesheet" href="/style.css">
   <script defer src="/demo.js"></script>
   <script async src="https://mvaneijgen.nl/credits/maker-credit.js?v=2"></script>
+  <!-- work:schema -->
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","@id":"https://launcher.mvaneijgen.nl/#app","name":"Launcher","url":"https://launcher.mvaneijgen.nl/","description":"Try an iPhone web launcher with example shortcuts, web links and loyalty cards.","image":"https://launcher.mvaneijgen.nl/share-v1.jpg","inLanguage":"en","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","author":{"@type":"Person","name":"Mitchel van Eijgen","url":"https://mvaneijgen.nl/"},"isPartOf":{"@type":"CollectionPage","@id":"https://mvaneijgen.nl/work/"}}</script>
+  <!-- /work:schema -->
 </head>
 <body id="top">
   <header class="wrap">
@@ -100,10 +103,20 @@
         <p>A small Node.js server on my private network saves one JSON file per profile. I can edit the layout on my laptop and use it on my phone.</p>
       </div>
     </section>
+  <!-- work:guide -->
+  <details class="tool-guide">
+    <summary>How to use Launcher</summary>
+    <p>Try an iPhone web launcher with example shortcuts, web links and loyalty cards.</p>
+    <p>Open the demo and select the coffee card to see its sample code. Use Reset to restore the starting layout.</p>
+    <h2>Does the demo run my personal shortcuts?</h2>
+    <p>No. The demo shows sample destinations as text. It has no connection to your shortcuts or personal cards.</p>
+    <p><a href="https://text.mvaneijgen.nl/">Text</a> · <a href="https://mvaneijgen.nl/keyboard/">Handwired Keyboards</a> · <a href="https://mvaneijgen.nl/work/#launcher">All projects</a></p>
+  </details>
+  <!-- /work:guide -->
   </main>
   <footer class="wrap">
     <maker-credit project="Launcher" reason="I wanted my favorite actions and loyalty cards within one tap, using the web tools I already know."><a href="https://mvaneijgen.nl/">Mitchel van Eijgen</a></maker-credit>
-    <span>Launcher demo v1.0</span><a href="#top">Back to top ↑</a>
+    <span>Launcher demo v1.1</span><a href="#top">Back to top ↑</a>
   </footer>
   <dialog aria-label="Launcher demo" id="demo">
     <div class="controls"><button id="reset">Reset demo</button><button id="close">Close ✕</button></div>
